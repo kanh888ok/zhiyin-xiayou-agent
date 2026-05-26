@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>知音虾游｜可交互访问入口 Mock</title>
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Microsoft YaHei",sans-serif;background:#fff7ed;color:#1f2937}.hero{background:linear-gradient(120deg,#7f1d1d,#b91c1c,#f97316);color:white;padding:48px 8vw}.hero h1{font-size:48px;margin:0 0 10px}.hero p{font-size:20px;max-width:900px}.badge{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 12px;margin:4px;background:rgba(255,255,255,.16)}.wrap{padding:28px 8vw}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border-radius:22px;padding:24px;box-shadow:0 14px 36px rgba(127,29,29,.12);border:1px solid #fed7aa}.card h2{margin-top:0;color:#b91c1c}.btn{border:0;background:#b91c1c;color:white;padding:12px 18px;border-radius:999px;font-weight:700;cursor:pointer}.out{white-space:pre-line;background:#111827;color:#f9fafb;border-radius:18px;padding:18px;margin-top:22px;min-height:180px;line-height:1.7}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.step{background:white;border:1px solid #fed7aa;border-radius:16px;padding:16px}@media(max-width:900px){.grid,.steps{grid-template-columns:1fr}.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+<section class="hero">
+<span class="badge">场景落地类</span><span class="badge">知音文化</span><span class="badge">小龙虾消费季</span><span class="badge">文旅运营 Agent</span>
+<h1>知音虾游｜汉阳文旅消费 AI 智能体</h1>
+<p>游客路线、商户引流、管理端运营三端闭环。评委打开链接即可完成 60 秒交互演示。</p>
+</section>
+<main class="wrap">
+<div class="grid">
+<div class="card"><h2>游客端</h2><p>生成“古琴台—晴川阁—小龙虾—汉阳造”夜游路线。</p><button class="btn" onclick="show('tourist')">生成路线</button></div>
+<div class="card"><h2>商户端</h2><p>为晴川阁附近小龙虾店生成团购标题和短视频脚本。</p><button class="btn" onclick="show('merchant')">生成营销方案</button></div>
+<div class="card"><h2>管理端</h2><p>生成“小龙虾消费季 + 夜经济 + 知音文化”的运营建议。</p><button class="btn" onclick="show('gov')">生成运营建议</button></div>
+</div>
+<div class="steps"><div class="step">① 意图识别</div><div class="step">② 本地知识检索</div><div class="step">③ 路线/营销/运营规划</div><div class="step">④ 可下载输出</div></div>
+<div id="out" class="out">点击上方任一按钮，模拟部署链接中的交互式 Agent 输出。</div>
+</main>
+<script>
+const outputs={
+tourist:`【游客端路线】\n18:00 钟家村集合 → 18:20 古琴台知音文化打卡 → 19:10 晴川阁江景夜游 → 20:10 晴川阁/钟家村周边小龙虾消费 → 21:20 汉阳造拍照收尾。\n\n传播文案：白天遇知音，晚上嘬虾子。汉阳这条夜游路线，把文化、江景和烟火气串起来。`,
+merchant:`【商户端方案】\n团购标题：晴川夜景后，来一份汉阳知音小龙虾。\n活动设计：凭古琴台/晴川阁打卡照片享指定套餐优惠。\n短视频脚本：先看江景，再吃虾；从晴川阁步行到店，完成汉阳夜游收尾。`,
+gov:`【管理端运营建议】\n主题：知音夜游 + 龙虾消费 + 江景打卡。\n动作：联动景区、商圈和餐饮商户，形成路线页、优惠券和短视频传播模板。\n指标：路线点击量、商户券核销量、夜间消费转化率、内容发布量。`};
+function show(k){document.getElementById('out').textContent=outputs[k];}
+</script>
+</body>
+</html>

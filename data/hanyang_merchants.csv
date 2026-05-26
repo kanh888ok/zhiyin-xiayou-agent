@@ -1,0 +1,8 @@
+﻿name,category,nearby,avg_price,tags,selling_points,data_type,source_name,source_url,notes
+楚味·亮亮蒸虾（汉阳首店）,小龙虾/湖北菜,钟家村,101,"小龙虾,钟家村,汉阳首店,夜宵,朋友聚餐",公开点评页显示其为钟家村小龙虾门店，适合作为钟家村夜游收尾和游客小龙虾消费样例。,public_poi_reference,大众点评公开页摘要,https://m.dianping.com/shop/727479223?msource=applemaps,POI信息来自公开摘要，营业状态和详细地址需上线前二次核验。
+靓靓蒸虾（汉阳龙阳熙苑公开线索）,小龙虾/连锁品牌,汉阳王家湾/龙阳片区,100,"小龙虾,蒸虾,汉阳,连锁品牌,夜宵",公开本地生活报道出现汉阳区龙阳熙苑附近靓靓蒸虾门店线索，可用于“武汉头部小龙虾品牌进汉阳”联动案例。,public_poi_reference,知音汉阳/大武汉公开生活报道,https://m.hanyang.app.dawuhanapp.com/p/4066.html,非官方商户库，后续接入地图/点评API前需人工核验。
+肥肥虾庄（武汉头部品牌联动）,小龙虾/头部品牌,武汉全域活动联动,120,"小龙虾,头部品牌,消费季,油焖大虾,品牌联动",2026武汉小龙虾消费季公开报道点名联动肥肥虾庄，可作为“城市级活动品牌联动”素材。,brand_reference,中国日报湖北频道/携程餐厅页,https://hb.chinadaily.com.cn/a/202604/29/WS69f1605da310942cc49a9fd6.html ; https://you.ctrip.com/food/145/5286222.html,不标注为汉阳门店，作为全市品牌联动和活动IP素材使用。
+靓靓蒸虾（武汉头部品牌联动）,小龙虾/头部品牌,武汉全域活动联动,110,"小龙虾,头部品牌,消费季,蒸虾,品牌联动",2026武汉小龙虾消费季公开报道点名联动靓靓蒸虾，适合做“龙虾消费季+知音夜游”联合活动话术。,brand_reference,中国日报湖北频道/高德地图,https://hb.chinadaily.com.cn/a/202604/29/WS69f1605da310942cc49a9fd6.html ; https://www.amap.com/place/B001B16GEI,具体汉阳门店需二次核验；当前作为品牌联动素材。
+乐福园钟家村店,湖北菜/本地餐饮,钟家村,85,"钟家村,湖北菜,本地餐饮,家庭,商务",武汉商务局公开获奖餐厅名单中出现乐福园钟家村店，可作为钟家村商圈本地餐饮补充。,public_award_reference,武汉市商务局-武汉十大名菜餐厅争霸赛获奖名单,https://sw.wuhan.gov.cn/xwdt/gzdt/202501/t20250108_2514793.shtml,适合补充非小龙虾客群；具体营业信息需上线前核验。
+汉阳造咖啡/文创轻食商户群,咖啡/轻食/文创消费,汉阳造文化创意产业园,45,"咖啡,拍照,青年,小红书,文创,艺术展",汉阳造园区具备休闲娱乐、餐饮酒吧等配套服务设施，适合白天打卡和青年内容传播。,scene_reference,汉阳区人民政府-风景名胜,https://www.hanyang.gov.cn/mlhy/fjms/,作为园区业态类型，不对应单一店铺。
+琴台演艺周边亲子餐饮场景,亲子餐饮/演艺后消费,琴台大剧院/月湖片区,75,"亲子,家庭,演艺,周末,文化消费",琴台大剧院和琴台文化艺术中心适合与亲子餐饮、演艺后消费、艺术展览联动。,scene_reference,汉阳区人民政府-风景名胜；Trip.com,https://www.hanyang.gov.cn/mlhy/fjms/ ; https://sg.trip.com/travel-guide/attraction/wuhan/qintai-grand-theatre-18097374,作为消费场景，不对应单一店铺。
